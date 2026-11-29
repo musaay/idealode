@@ -198,3 +198,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Pckgr (Thomas Mahony) — Microsoft Intune için yazılım paketleme/güncelleme sürecini otomatikleştiren Melbourne merkezli web SaaS, kurucu beyanıyla $1M+ ARR / küçük ekip, Reddit/Facebook topluluklarında organik büyüme (2026-11-27)
 - Adaptive Assessment SaaS (acquire.com ilanı) — K-12 okul bölgeleri için patent başvurulu AI uyarlanabilir sınav platformu + eğitim paketi, $500K ARR (2026-11-28)
 - AI Text-to-SQL SaaS (acquire.com ilanı) — legacy veritabanlarını (Oracle/SQL Server/Mongo) doğal dille sorgulayan araç, $45-61K ARR / 238+ abone (2026-11-28)
+- Porno Engelleyici Uygulama (Flippa ilanı) — iPhone/Windows'ta atlanamayan teknikle yetişkin içeriği engelleyen B2C dijital-sağlık uygulaması, $240K toplam gelir / $206K net kâr / $10.5K MRR (2026-11-29)
+- B2B Veri Zenginleştirme Platformu (acquire.com ilanı) — şirket/işe-alım/teknoloji-kullanımı verisini AI ile birleştiren B2B veri API'si, ~$400-450K ARR / 2.4x YoY büyüme (2026-11-29)
