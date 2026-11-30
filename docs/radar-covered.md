@@ -200,3 +200,7 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - AI Text-to-SQL SaaS (acquire.com ilanı) — legacy veritabanlarını (Oracle/SQL Server/Mongo) doğal dille sorgulayan araç, $45-61K ARR / 238+ abone (2026-11-28)
 - Porno Engelleyici Uygulama (Flippa ilanı) — iPhone/Windows'ta atlanamayan teknikle yetişkin içeriği engelleyen B2C dijital-sağlık uygulaması, $240K toplam gelir / $206K net kâr / $10.5K MRR (2026-11-29)
 - B2B Veri Zenginleştirme Platformu (acquire.com ilanı) — şirket/işe-alım/teknoloji-kullanımı verisini AI ile birleştiren B2B veri API'si, ~$400-450K ARR / 2.4x YoY büyüme (2026-11-29)
+- AI Performans Yönetimi SaaS'ı (acquire.com ilanı) — KOBİ'ler için AI destekli çalışan performans değerlendirme platformu, $148K ARR / %75 operasyon marjı (2026-11-30)
+- Codédex (Sonny Li) — programlama derslerini RPG oyunu seviye/ilerleme sistemiyle birleştiren öğrenim platformu, TrustMRR doğrulamalı ~$83-84K MRR (2026-11-30)
+- Value AI: Item Price Scanner (Flippa ilanı) — fotoğraftan AI ürün tanıma + piyasa değeri tahmini + otomatik eBay ilanı oluşturan ikinci-el satıcı uygulaması, ~$2.3K MRR (2026-11-30)
+- n8n-io/nod (n8n Labs) — kullanıcının kendi bilgisayarında çalışan, onay bekleyerek çok adımlı iş yürüten açık kaynak kişisel AI ajan, ★5.4K, ivme (2026-11-30)
