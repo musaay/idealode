@@ -204,3 +204,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Codédex (Sonny Li) — programlama derslerini RPG oyunu seviye/ilerleme sistemiyle birleştiren öğrenim platformu, TrustMRR doğrulamalı ~$83-84K MRR (2026-11-30)
 - Value AI: Item Price Scanner (Flippa ilanı) — fotoğraftan AI ürün tanıma + piyasa değeri tahmini + otomatik eBay ilanı oluşturan ikinci-el satıcı uygulaması, ~$2.3K MRR (2026-11-30)
 - n8n-io/nod (n8n Labs) — kullanıcının kendi bilgisayarında çalışan, onay bekleyerek çok adımlı iş yürüten açık kaynak kişisel AI ajan, ★5.4K, ivme (2026-11-30)
+- Polifly (Yoav Ayalon) — Polymarket/Kalshi tahmin piyasası işlemcileri için whale-takip/kopya-işlem/edge-tespiti AI aracı, Whop doğrulamalı $328.941 MRR, satışta (2026-12-01)
+- Semi-Absentee AI Psychic Reading Business (Flippa ilanı) — persona-markalı AI destekli ruh okuma/soulmate-portresi hizmeti, $19.642/ay net kâr (~$1.5M TTM gelir), $385K satış fiyatı (2026-12-01)
