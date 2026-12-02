@@ -206,3 +206,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - n8n-io/nod (n8n Labs) — kullanıcının kendi bilgisayarında çalışan, onay bekleyerek çok adımlı iş yürüten açık kaynak kişisel AI ajan, ★5.4K, ivme (2026-11-30)
 - Polifly (Yoav Ayalon) — Polymarket/Kalshi tahmin piyasası işlemcileri için whale-takip/kopya-işlem/edge-tespiti AI aracı, Whop doğrulamalı $328.941 MRR, satışta (2026-12-01)
 - Semi-Absentee AI Psychic Reading Business (Flippa ilanı) — persona-markalı AI destekli ruh okuma/soulmate-portresi hizmeti, $19.642/ay net kâr (~$1.5M TTM gelir), $385K satış fiyatı (2026-12-01)
+- Store Stock Checker (Bryce) — gerçek zamanlı Apple Store stok takip/bildirim servisi, Stripe doğrulamalı $29.335 MRR, 2 aydan kısa sürede (2026-12-02)
+- SoundBoost.ai / eski adıyla Diktatorial (Berkan Cesur) — metin promptuyla yönlendirilen AI müzik mastering + ücretsiz stem ayırıcı huni, $37.449 MRR (2026-12-02)
