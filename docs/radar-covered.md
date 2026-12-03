@@ -208,3 +208,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Semi-Absentee AI Psychic Reading Business (Flippa ilanı) — persona-markalı AI destekli ruh okuma/soulmate-portresi hizmeti, $19.642/ay net kâr (~$1.5M TTM gelir), $385K satış fiyatı (2026-12-01)
 - Store Stock Checker (Bryce) — gerçek zamanlı Apple Store stok takip/bildirim servisi, Stripe doğrulamalı $29.335 MRR, 2 aydan kısa sürede (2026-12-02)
 - SoundBoost.ai / eski adıyla Diktatorial (Berkan Cesur) — metin promptuyla yönlendirilen AI müzik mastering + ücretsiz stem ayırıcı huni, $37.449 MRR (2026-12-02)
+- 1Lookup (Robby Frank) — 76 farklı veri ürününü (doğrulama, zenginleştirme, B2B prospecting, SEO, transkripsiyon) tek API key + tek kredi havuzunda birleştiren B2B veri platformu, TrustMRR doğrulamalı $248.393 MRR, 705 abonelik (2026-12-03)
+- 3AK Track & Field (Christian Rac, Braylin Byrd) — iki üniversiteli atletin no-code (Rork) ile yaptığı atletizme özel AI koçluk/performans takip mobil uygulaması, $19-20K/ay gelir (2026-12-03)
