@@ -210,3 +210,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - SoundBoost.ai / eski adıyla Diktatorial (Berkan Cesur) — metin promptuyla yönlendirilen AI müzik mastering + ücretsiz stem ayırıcı huni, $37.449 MRR (2026-12-02)
 - 1Lookup (Robby Frank) — 76 farklı veri ürününü (doğrulama, zenginleştirme, B2B prospecting, SEO, transkripsiyon) tek API key + tek kredi havuzunda birleştiren B2B veri platformu, TrustMRR doğrulamalı $248.393 MRR, 705 abonelik (2026-12-03)
 - 3AK Track & Field (Christian Rac, Braylin Byrd) — iki üniversiteli atletin no-code (Rork) ile yaptığı atletizme özel AI koçluk/performans takip mobil uygulaması, $19-20K/ay gelir (2026-12-03)
+- StateShift (Johnny Miller, Starter Story vaka çalışması) — kodlama bilmeyen kurucunun Claude Code/Codex ile yazdığı, nefes/meditasyon temelli anksiyete uygulaması, $14-15K/ay gelir (2026-12-04)
+- Fondeobot (Flippa ilanı) — hazır otomatik trading botu + VPS kurulumu + prop-firm fonlama sınavı geçme desteğini tek pakette satan hizmet, ~$11K/ay kâr / %89 marj (2026-12-04)
