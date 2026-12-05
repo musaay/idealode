@@ -212,3 +212,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - 3AK Track & Field (Christian Rac, Braylin Byrd) — iki üniversiteli atletin no-code (Rork) ile yaptığı atletizme özel AI koçluk/performans takip mobil uygulaması, $19-20K/ay gelir (2026-12-03)
 - StateShift (Johnny Miller, Starter Story vaka çalışması) — kodlama bilmeyen kurucunun Claude Code/Codex ile yazdığı, nefes/meditasyon temelli anksiyete uygulaması, $14-15K/ay gelir (2026-12-04)
 - Fondeobot (Flippa ilanı) — hazır otomatik trading botu + VPS kurulumu + prop-firm fonlama sınavı geçme desteğini tek pakette satan hizmet, ~$11K/ay kâr / %89 marj (2026-12-04)
+- Pennyloot (harzx_01, TrustMRR) — Home Depot mağazalarında penny/indirim ürünü bulan, mağaza bazlı stok/fiyat geçmişi/bildirim sunan reseller uygulaması, $3.562 MRR, 170 abonelik, 2026-10 kuruluş (2026-12-05)
