@@ -215,3 +215,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Pennyloot (harzx_01, TrustMRR) — Home Depot mağazalarında penny/indirim ürünü bulan, mağaza bazlı stok/fiyat geçmişi/bildirim sunan reseller uygulaması, $3.562 MRR, 170 abonelik, 2026-10 kuruluş (2026-12-05)
 - AEO Engine (Vijay Jacob) — ChatGPT/Perplexity/Google AI Overviews'te marka görünürlüğü için sabit ücretli uçtan uca AI-SEO ajansı hizmeti, Stripe doğrulamalı (TrustMRR) $192.113 MRR, 63 abonelik (2026-12-06)
 - Lancer.app (Ivan Nedelkovski) — Upwork'te iş bulma/niteleme/teklif vermeyi otomatikleştiren AI ajanı, Stripe doğrulamalı (TrustMRR) $17.680 MRR, 114 abonelik, $218.820 tüm-zamanlar gelir (2026-12-06)
+- Levla (LevelUp) — RuneScape esintili idle-macera RPG mekaniğiyle alışkanlık/görev tamamlamayı karakter gelişimine bağlayan gamified habit-tracker mobil uygulama, ~$20K/ay (çoğu yıllık/lifetime), 6 ayda (2026-12-07)
+- jundot/omlx — Apple Silicon Mac'lerde menü çubuğundan yönetilen, RAM+SSD katmanlı KV-cache ve continuous batching ile yerel LLM/VLM çıkarım sunucusu, ★24.8K, ivme (2026-12-07)
