@@ -217,3 +217,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Lancer.app (Ivan Nedelkovski) — Upwork'te iş bulma/niteleme/teklif vermeyi otomatikleştiren AI ajanı, Stripe doğrulamalı (TrustMRR) $17.680 MRR, 114 abonelik, $218.820 tüm-zamanlar gelir (2026-12-06)
 - Levla (LevelUp) — RuneScape esintili idle-macera RPG mekaniğiyle alışkanlık/görev tamamlamayı karakter gelişimine bağlayan gamified habit-tracker mobil uygulama, ~$20K/ay (çoğu yıllık/lifetime), 6 ayda (2026-12-07)
 - jundot/omlx — Apple Silicon Mac'lerde menü çubuğundan yönetilen, RAM+SSD katmanlı KV-cache ve continuous batching ile yerel LLM/VLM çıkarım sunucusu, ★24.8K, ivme (2026-12-07)
+- BrainRot (Yoni Smolyar, Brock Anderson) — dijital evcil hayvanın engellenen uygulamada geçirilen süreyle "çürüdüğü" oyunlaştırılmış ekran-süresi/odaklanma uygulaması, ~$400K/ay, 150K+ kullanıcı, ~1 yaşında (2026-12-08)
