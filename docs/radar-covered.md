@@ -224,3 +224,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - AI Site Builder (Claude MCP) (acquire.com ilanı) — şablondan AI ile site/landing page üreten, oluşturduğu siteleri Claude.ai'a ve diğer MCP istemcilerine kendi MCP sunucusu + API'si üzerinden açan ajan-ilk site inşa aracı, $12K ARR (2026-12-10)
 - Politik Simülasyon Oyunu (Flippa ilanı) — iOS/Android için Unity tabanlı politik kampanya/yönetim simülasyon oyunu, Temmuz 2025'ten bu yana $1.1M gelir / $385K kâr (2026-12-11)
 - Girişsiz (No-Login) Sosyal Medya Analitik Uygulaması (Flippa ilanı) — resmi veri dışa aktarımından, hesap bağlamadan/şifre istemeden sosyal medya analitiği üreten iOS/Android abonelik uygulaması, ilk 10 ayda $388.9K gelir / $205.6K kâr (2026-12-11)
+- Brawler (George Lampropoulos) — kamera görüntüsünden anlık teknik geri bildirim veren AI boks antrenörü mobil uygulaması, $32.659 MRR / 6.418 aktif abonelik, RevenueCat doğrulamalı (TrustMRR) (2026-12-13)
+- Lotty (Flippa ilanı) — loto biletini taratıp kazanan numarayı anında kontrol eden iOS uygulaması, 11 ayda $60.034 gelir / $31.529 kâr, 1.017 ödeyen abone (2026-12-13)
