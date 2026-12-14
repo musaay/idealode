@@ -226,6 +226,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Girişsiz (No-Login) Sosyal Medya Analitik Uygulaması (Flippa ilanı) — resmi veri dışa aktarımından, hesap bağlamadan/şifre istemeden sosyal medya analitiği üreten iOS/Android abonelik uygulaması, ilk 10 ayda $388.9K gelir / $205.6K kâr (2026-12-11)
 - Brawler (George Lampropoulos) — kamera görüntüsünden anlık teknik geri bildirim veren AI boks antrenörü mobil uygulaması, $32.659 MRR / 6.418 aktif abonelik, RevenueCat doğrulamalı (TrustMRR) (2026-12-13)
 - Lotty (Flippa ilanı) — loto biletini taratıp kazanan numarayı anında kontrol eden iOS uygulaması, 11 ayda $60.034 gelir / $31.529 kâr, 1.017 ödeyen abone (2026-12-13)
-- uhoh.com (Jonathan Sturgeon) — ücreti müşterinin kendisinin belirlediği "pay-what-you-think" fiyatlamalı yönetilen IT help-desk hizmeti, $41.893 MRR, 36 abonelik (Stripe doğrulamalı, TrustMRR) (2026-12-14)
 - Strata (Niko1221) — tüketici bilgisayarında tek tıkla kurulan, büyük modelleri yerelde çalıştırıp sohbet/kodlama/görsel üreten açık kaynak masaüstü AI uygulaması, ★62.9K, ivme (2026-12-14)
 - Archify (tt-a1i) — AI kodlama ajanı üzerinden kod tabanı/fikri etkileşimli tek-dosya HTML diyagrama çeviren açık kaynak agent skill, ★109.8K, ivme (2026-12-14)
