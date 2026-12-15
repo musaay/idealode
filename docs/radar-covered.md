@@ -228,3 +228,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Lotty (Flippa ilanı) — loto biletini taratıp kazanan numarayı anında kontrol eden iOS uygulaması, 11 ayda $60.034 gelir / $31.529 kâr, 1.017 ödeyen abone (2026-12-13)
 - Strata (Niko1221) — tüketici bilgisayarında tek tıkla kurulan, büyük modelleri yerelde çalıştırıp sohbet/kodlama/görsel üreten açık kaynak masaüstü AI uygulaması, ★62.9K, ivme (2026-12-14)
 - Archify (tt-a1i) — AI kodlama ajanı üzerinden kod tabanı/fikri etkileşimli tek-dosya HTML diyagrama çeviren açık kaynak agent skill, ★109.8K, ivme (2026-12-14)
+- Voicy (Kourosh Ghaffari) — Whisper tabanlı, masaüstü/mobilde tüm uygulamalar arası çalışan AI dikte (sesten metne) uygulaması, TrustMRR doğrulamalı $12.671 MRR, 1.571 abonelik (2026-12-15)
+- ChatSEO (Paul Vengeons) — Google Search Console'a bağlanıp sıralama/trafik için eyleme geçirilebilir öneri üreten AI SEO asistanı, TrustMRR doğrulamalı $29.513/ay (son 30 gün) (2026-12-15)
