@@ -232,3 +232,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - ChatSEO (Paul Vengeons) — Google Search Console'a bağlanıp sıralama/trafik için eyleme geçirilebilir öneri üreten AI SEO asistanı, TrustMRR doğrulamalı $29.513/ay (son 30 gün) (2026-12-15)
 - Car Dealer Tracker (Aydan) — bağımsız oto bayileri/araç flipper'ları için envanter, açık artırma/tadilat gideri, araç başı kâr ve CRM'i birleştiren mobil/web SaaS, RevenueCat doğrulamalı $1.637 MRR, 92 abone (2026-12-16)
 - Ulio (acquire.com ilanı) — girişimci/ajansların küçük işletmelere kendi markalarıyla sattığı white-label AI sesli resepsiyon/soğuk-arama/SMS otomasyon platformu, ~$444K ARR, $399K satış fiyatı (2026-12-16)
+- Field Bend (Chris R) — elektrikçiler için metal kondüvit bükme ölçüsü hesaplayıp adım adım görsel talimat veren mobil uygulama, TrustMRR/RevenueCat doğrulamalı $162.260 tüm-zamanlar gelir, 58.600 kullanıcı (2026-12-17)
+- Blort AI (Angelo Alaimo) — viral Reels/TikTok/YouTube videolarını transkript+görsel analiz edip AI ile içerik senaryosu/fikri üreten görsel canvas aracı, TrustMRR/Stripe doğrulamalı $7.062 MRR, 179 abonelik (2026-12-17)
