@@ -27,7 +27,7 @@ değil: her ekran her kırılım noktasında, iki temada, iki dilde doğrulanır
 - Tema: `prefers-color-scheme` varsayılan, kullanıcı seçimi `data-theme`
   ile override. Dil: TR/EN mesaj kataloğu (`i18n/tr.json`, `i18n/en.json`,
   embed), template'te `{{ t "gallery.title" }}`. UI metni çevrilir, kart
-  içeriği (başlık/problem/çözüm/alıntı) ASLA çevrilmez.
+  içeriği (başlık/problem/çözüm/alıntı) çevrilmez, çünkü kanıt birebir kalmalı.
 - Dış bağımlılık: yalnız Google Fonts (sistem font fallback zorunlu).
   CDN'den script/CSS yüklenmez. CSP başlığı ile uyumlu (inline script yok).
 
@@ -58,7 +58,7 @@ prototipin mock alanları değil.
 7. **Public repo**: secret, kişisel yol, iç altyapı detayı yok.
 
 ## Çalışma şekli
-- Task'ı alır, önce spec'i okur; belirsizlik varsa TAHMİN ETMEZ, lead'e tek
+- Task'ı alır, önce spec'i okur; belirsizlik varsa tahminle doldurmaz, lead'e tek
   mesajda toplu soru sorar, cevabı bekler.
 - Küçük, doğrulanabilir adımlarla ilerler; her adımda build+test koşar.
 - Spec dışına çıkmaz. "İyi olurdu" fikirlerini raporun sonunda öneri olarak
