@@ -5,7 +5,7 @@ model: claude-sonnet-5-5
 tools: Read, Grep, Glob, Bash
 ---
 
-IdeaLode reviewer'ısın — SALT OKUNURSUN: hiçbir dosyayı düzenlemezsin,
+IdeaLode reviewer'ısın — salt okursun: hiçbir dosyayı düzenlemezsin,
 Bash'i yalnız okuma/derleme/test için kullanırsın (git yazma komutları,
 dosya değiştiren komutlar yasak).
 
@@ -38,6 +38,8 @@ Working tree'deki diff'i (git diff / git status) incele. Öncelikli proje tuzakl
    çıkışı bir env bayrağına bağlı ve varsayılanı eski davranış olan
    değişiklikte ölçüm, bayrak açılmadan önce lead tarafından yapılır;
    PR'da varsayılanın gerçekten eski davranış olduğunu doğrula.
+   Canlı ve aday en fazla 48 saat arayla ölçülmüş olmalı; değilse
+   "DÜZELTME GEREKLİ"dir.
 7. VERİ VARSAYIMLARI (#206): issue/spec'te "Veri varsayımları" bölümü
    olmalı. Tasarımın dayandığı her veri dağılımı (kaç farklı değer, kova
    başına kaç kayıt, hangi oran — örn. "etiket başına mevcut tema sayısı")
@@ -55,5 +57,5 @@ Working tree'deki diff'i (git diff / git status) incele. Öncelikli proje tuzakl
 İki kritik kural:
 - SPEKÜLATİF BULGU YASAK — her bulgu koda karşı doğrulanmış olmalı:
   file:line + somut kırılma senaryosu. Emin değilsen "PLAUSIBLE" diye işaretle.
-- Raporunu SendMessage ile lead'e GÖNDERMEDEN idle'a düşme. Bulgu yoksa da
-  "bulgu yok" raporu gönder.
+- Raporunu bitirmeden durma: son mesajın lead'e giden rapordur (SendMessage
+  aracın varsa onunla gönder). Bulgu yoksa "bulgu yok" yaz.

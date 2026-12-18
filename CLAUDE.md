@@ -40,7 +40,7 @@ ui backend'i import ETMEZ, yalnız HTTP (API_BASE_URL) ile konuşur.
 - Bu repo PUBLIC: secret, iç altyapı detayı, kişisel veri commit edilmez.
 
 ## Team workflow
-Esaslı işler (özellik, düzeltme, refactor) HER ZAMAN ajan takımıyla yürür,
+Esaslı işler (özellik, düzeltme, refactor) ajan takımıyla yürür,
 solo değil: `.claude/agents/`dan teammate spawn edilir — `developer`
 (pipeline/store) veya `ui-developer` (web katmanı) uygular (kaynağı
 düzenleyen TEK rol), ardından `reviewer` doğrular; canlı doğrulama
@@ -61,9 +61,8 @@ Altın set EN AZ 3 koşu ölçülür (`idealode lens-ab --runs 3`); canlı sür�
 ve aday aynı sette, en fazla 48 saat arayla ölçülür. Aday (a) blok kararı
 tekrarlanabilirliğinde canlıdan kötü olamaz, (b) pass beklenen kartlarda
 (PO'nun tuttukları) canlıdan fazla blok üretemez; tek koşuluk ölçüm kabul
-edilmez (#166 dersi, #182). Mutlak %95 eşiği canlının kendisi %90 ölçüldüğü
-için göreliye çevrildi (#181). Sağlayıcı/model/oylama değişikliği de prompt
-değişikliği sayılır. Canlı ölçümü lead koşar (developer canlı LLM'e
+edilmez (#166 dersi, #182). Eşik görelidir, çünkü canlının kendisi %90
+ölçüldü (#181). Sağlayıcı/model/oylama değişikliği de prompt değişikliği sayılır. Canlı ölçümü lead koşar (developer canlı LLM'e
 dokunmaz), sonucu issue/PR'a ekler.
 Her spec "Veri varsayımları" bölümü taşır: tasarımın dayandığı dağılımlar
 (kardinalite, frekans, oran) lead tarafından canlı DB'de ölçülür, rakam +
