@@ -242,3 +242,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - lumabar (kenzo) — Windows için macOS tarzı dock + 100'den fazla canlı widget + AI sesli kontrol sunan tek-seferlik ücretli masaüstü özelleştirme uygulaması, TrustMRR doğrulamalı son 30 günde $9.113 gelir, ~3.000 ödeyen kullanıcı (2026-12-21)
 - Leonxlnx/cinetic — kodlama ajanlarının (Claude Code/Codex) briften senaryo yazıp müziğe göre kesim yaparak lansman/tanıtım filmi ürettiği açık kaynak motion-design agent skill'i, ★7.5K, ivme (2026-12-21)
 - Ray-lea/Argus — Rust/GPUI ile yazılmış, Windows Görev Yöneticisi'nin yerini alan + MCP üzerinden salt-okunur AI sorgulama sunan açık kaynak sistem izleyici, ★29.9K, ivme (2026-12-21)
+- Stacker (Misha) — GLP-1/peptit kullanıcıları için doz/stok takibi yapan sade tasarımlı iOS uygulaması, StarterStory doğrulamalı ~$23K MRR / 28 günde ~$50K gelir (2026-12-22)
