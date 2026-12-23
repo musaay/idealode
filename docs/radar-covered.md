@@ -243,3 +243,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Leonxlnx/cinetic — kodlama ajanlarının (Claude Code/Codex) briften senaryo yazıp müziğe göre kesim yaparak lansman/tanıtım filmi ürettiği açık kaynak motion-design agent skill'i, ★7.5K, ivme (2026-12-21)
 - Ray-lea/Argus — Rust/GPUI ile yazılmış, Windows Görev Yöneticisi'nin yerini alan + MCP üzerinden salt-okunur AI sorgulama sunan açık kaynak sistem izleyici, ★29.9K, ivme (2026-12-21)
 - Stacker (Misha) — GLP-1/peptit kullanıcıları için doz/stok takibi yapan sade tasarımlı iOS uygulaması, StarterStory doğrulamalı ~$23K MRR / 28 günde ~$50K gelir (2026-12-22)
+- Post Bridge (Jack Friks) — tek dashboard'dan çoklu sosyal medya platformuna paylaşım yapan, ücretsiz plan vermeyen zamanlayıcı SaaS'ı, TrustMRR doğrulamalı $50.868 MRR, 1.589 abonelik (2026-12-23)
