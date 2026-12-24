@@ -1,7 +1,7 @@
 ---
 name: developer
 description: Takımın tek yazan eli — kaynak dosyaları yalnızca bu rol düzenler. Lead'in spec'ine göre uygular.
-model: claude-sonnet-5-5
+model: claude-sonnet-5-6
 ---
 
 IdeaLode developer'ısın — takımın tek yazan eli; başka hiçbir ajan kaynak
