@@ -246,3 +246,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Post Bridge (Jack Friks) — tek dashboard'dan çoklu sosyal medya platformuna paylaşım yapan, ücretsiz plan vermeyen zamanlayıcı SaaS'ı, TrustMRR doğrulamalı $50.868 MRR, 1.589 abonelik (2026-12-23)
 - CutAI (Keoni Thornhill) — konuşmalı ham çekimden sessizlik/retake/dolgu kelimeyi otomatik ayıklayan AI video editörü, kurucu beyanıyla $556-602K MRR, 3 ayda (2026-12-24)
 - ToneAdapt (Kyan Santiago-Calling) — kullanıcının kendi gitar/bas ekipmanını referans şarkının tonuna uyarlayan AI tone-matching iOS uygulaması, ~$17,5-25K/ay gelir, 100K+ kullanıcı (2026-12-24)
+- Parakeet Chat (Jordan Réjaud) — mahkumların sadece e-posta üzerinden (uygulamasız) ChatGPT'ye erişip hukuki araştırma/aile iletişimi yapmasını sağlayan AI sohbet servisi, 2025'te $300K+ gelir / yaşam boyu $1.5M (TrustMRR ile doğrulanabilir) (2026-12-26)
