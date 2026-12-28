@@ -248,3 +248,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - ToneAdapt (Kyan Santiago-Calling) — kullanıcının kendi gitar/bas ekipmanını referans şarkının tonuna uyarlayan AI tone-matching iOS uygulaması, ~$17,5-25K/ay gelir, 100K+ kullanıcı (2026-12-24)
 - Parakeet Chat (Jordan Réjaud) — mahkumların sadece e-posta üzerinden (uygulamasız) ChatGPT'ye erişip hukuki araştırma/aile iletişimi yapmasını sağlayan AI sohbet servisi, 2025'te $300K+ gelir / yaşam boyu $1.5M (TrustMRR ile doğrulanabilir) (2026-12-26)
 - Bazzly (Filip Panoski) — "sıfır ban riski" vaadiyle Reddit'te organik yorum/gönderi yoluyla müşteri kazanımını otomatikleştiren solo-kurucu SaaS'ı, TrustMRR doğrulamalı $63.468 MRR, 308 abonelik (2026-12-27)
+- Thysrael/Horizon — açık kaynak kendi-barındırılan AI haber radarı (HN/Reddit/RSS/X/GitHub), ★21.7K, ivme (2026-12-28)
+- kalil0321/reverse-api-engineer — web sitesini AI ajanlar için tipli API istemcisine çeviren CLI, ★14.2K, ivme (2026-12-28)
