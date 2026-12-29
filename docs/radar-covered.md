@@ -250,3 +250,4 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Bazzly (Filip Panoski) — "sıfır ban riski" vaadiyle Reddit'te organik yorum/gönderi yoluyla müşteri kazanımını otomatikleştiren solo-kurucu SaaS'ı, TrustMRR doğrulamalı $63.468 MRR, 308 abonelik (2026-12-27)
 - Thysrael/Horizon — açık kaynak kendi-barındırılan AI haber radarı (HN/Reddit/RSS/X/GitHub), ★21.7K, ivme (2026-12-28)
 - kalil0321/reverse-api-engineer — web sitesini AI ajanlar için tipli API istemcisine çeviren CLI, ★14.2K, ivme (2026-12-28)
+- Vidovo (Elijah Khasabo) — markalarla UGC/influencer içerik üreticilerini eşleştiren pazaryeri + yönetilen ajans hizmeti, $4.1M ARR run-rate (2026-12-29)
