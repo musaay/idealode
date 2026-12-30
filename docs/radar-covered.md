@@ -3,6 +3,24 @@
 Günlük pazar araştırması rutini bu listedeki ürünleri TEKRAR raporlamaz.
 Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 
+## Kaynak kuralı (PO kararı, 2026-12-30)
+
+Radar görevinin parçasıdır. Görev metnindeki kaynak listesiyle çelişirse bu
+kural geçerlidir.
+
+- **flippa.com yasak kaynaktır.** Görev metni izinli sayıyor olsa bile açılmaz;
+  arama özetindeki rakamı, metni ve linki de kullanılmaz.
+- **starterstory.com yalnız ürün adı bulmak içindir.** Rakamı, metni ve linki
+  `evidence` ya da `source_url` alanına yazılmaz.
+- **trustmrr.com ve acquire.com yasağı aynen sürer.**
+- Gelir rakamı kurucunun kendi paylaşımından, şirketin kendi sitesinden ya da
+  bir haberden alınır ve `source_url` o sayfa olur. Bunlardan biri bulunamazsa
+  ürün alınmaz; hiç ürün kalmazsa "bugün uygun tohum yok" yazılır.
+
+Bu bölüm aşağıdaki listeye satır eklenirken değiştirilmez.
+
+## İşlenmiş ürünler
+
 - ThirstySprout — yetenek pazaryeri, $2.5M+/yıl (2026-08-17)
 - AI Directories — dizinlere otomatik gönderim, portföyde $10K+/ay (2026-08-17)
 - B2C konuşma terapisi uygulaması (acquire.com ilanı) — $300K ARR (2026-08-17)
