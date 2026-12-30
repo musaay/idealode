@@ -251,3 +251,5 @@ Yeni raporlanan her ürün buraya eklenir (elle, rapor değerlendirilirken).
 - Thysrael/Horizon — açık kaynak kendi-barındırılan AI haber radarı (HN/Reddit/RSS/X/GitHub), ★21.7K, ivme (2026-12-28)
 - kalil0321/reverse-api-engineer — web sitesini AI ajanlar için tipli API istemcisine çeviren CLI, ★14.2K, ivme (2026-12-28)
 - Vidovo (Elijah Khasabo) — markalarla UGC/influencer içerik üreticilerini eşleştiren pazaryeri + yönetilen ajans hizmeti, $4.1M ARR run-rate (2026-12-29)
+- Shopify B2B Toptan Satış Eklentisi (Flippa ilanı) — kademeli fiyatlandırma/bayi kaydı/net ödeme vadesiyle mağazayı B2B toptana çeviren eklenti, TTM $100.2K gelir, 474 ödeyen tüccar (2026-12-30)
+- AI Kıyafet Deneme Uygulaması (Flippa ilanı) — fotoğraftan AI ile üstünde kıyafet gösteren abonelik+kredi modelli moda uygulaması, 10 ayda $32.4K gelir (2026-12-30)
