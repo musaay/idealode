@@ -271,3 +271,5 @@ Bu bölüm aşağıdaki listeye satır eklenirken değiştirilmez.
 - Vidovo (Elijah Khasabo) — markalarla UGC/influencer içerik üreticilerini eşleştiren pazaryeri + yönetilen ajans hizmeti, $4.1M ARR run-rate (2026-12-29)
 - Shopify B2B Toptan Satış Eklentisi (Flippa ilanı) — kademeli fiyatlandırma/bayi kaydı/net ödeme vadesiyle mağazayı B2B toptana çeviren eklenti, TTM $100.2K gelir, 474 ödeyen tüccar (2026-12-30)
 - AI Kıyafet Deneme Uygulaması (Flippa ilanı) — fotoğraftan AI ile üstünde kıyafet gösteren abonelik+kredi modelli moda uygulaması, 10 ayda $32.4K gelir (2026-12-30)
+- OpenAlternative + Dirstarter (Piotr Kulpinski) — açık kaynak "açık kaynak alternatifleri" dizini + kendi taklitçilerine sattığı dizin-boilerplate ürünü, Dirstarter ~$5K/ay (~200 müşteri), OpenAlternative $6K+ MRR (2026-12-31)
+- mytello / simsolo / Crewsim (Michael Schöpfer) — Viyanalı tek kurucunun personelsiz yürüttüğü üç telekom/eSIM ürünü (genel uluslararası arama + tatilci eSIM + uçuş ekibine özel eSIM), toplam ~$3M ARR (2026-12-31)
