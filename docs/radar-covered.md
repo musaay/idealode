@@ -273,3 +273,5 @@ Bu bölüm aşağıdaki listeye satır eklenirken değiştirilmez.
 - AI Kıyafet Deneme Uygulaması (Flippa ilanı) — fotoğraftan AI ile üstünde kıyafet gösteren abonelik+kredi modelli moda uygulaması, 10 ayda $32.4K gelir (2026-12-30)
 - OpenAlternative + Dirstarter (Piotr Kulpinski) — açık kaynak "açık kaynak alternatifleri" dizini + kendi taklitçilerine sattığı dizin-boilerplate ürünü, Dirstarter ~$5K/ay (~200 müşteri), OpenAlternative $6K+ MRR (2026-12-31)
 - mytello / simsolo / Crewsim (Michael Schöpfer) — Viyanalı tek kurucunun personelsiz yürüttüğü üç telekom/eSIM ürünü (genel uluslararası arama + tatilci eSIM + uçuş ekibine özel eSIM), toplam ~$3M ARR (2026-12-31)
+- Enginy (Kai Brandt) — niyet sinyaline (LinkedIn/site ziyareti/rol değişimi) dayalı, uyumlu çok-kanallı outbound dizileri kuran AI satış işletim sistemi, GetLatka röportajı doğrulamalı ~€7M ARR, 650 ödeyen hesap (2027-01-01)
+- Polotno (Anton Lavrenov) — geliştiricilerin kendi ürününe gömebileceği, tarayıcıda/kendi altyapısında çalışan ticari Canva-benzeri tasarım editörü SDK'sı, kurucu beyanıyla $60K MRR, 200+ müşteri (2027-01-01)
