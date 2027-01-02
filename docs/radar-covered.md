@@ -275,3 +275,5 @@ Bu bölüm aşağıdaki listeye satır eklenirken değiştirilmez.
 - mytello / simsolo / Crewsim (Michael Schöpfer) — Viyanalı tek kurucunun personelsiz yürüttüğü üç telekom/eSIM ürünü (genel uluslararası arama + tatilci eSIM + uçuş ekibine özel eSIM), toplam ~$3M ARR (2026-12-31)
 - Enginy (Kai Brandt) — niyet sinyaline (LinkedIn/site ziyareti/rol değişimi) dayalı, uyumlu çok-kanallı outbound dizileri kuran AI satış işletim sistemi, GetLatka röportajı doğrulamalı ~€7M ARR, 650 ödeyen hesap (2027-01-01)
 - Polotno (Anton Lavrenov) — geliştiricilerin kendi ürününe gömebileceği, tarayıcıda/kendi altyapısında çalışan ticari Canva-benzeri tasarım editörü SDK'sı, kurucu beyanıyla $60K MRR, 200+ müşteri (2027-01-01)
+- Sober Tracker (Ivan Terekhin) — hesap açmadan/cihaz-içi çalışan alkol bırakma-ayıklık takip uygulaması, 10.000+ kullanıcı (2027-01-02)
+- Flibbo (Sina Sinry) — kod bilmeyen kurucunun AI ile geliştirdiği çoklu-platform içerik üretici mobil asistan, $2M+ toplam satış (2027-01-02)
